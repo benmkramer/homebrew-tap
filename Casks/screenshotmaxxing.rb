@@ -1,6 +1,6 @@
 cask "screenshotmaxxing" do
-  version "2.0.10,15"
-  sha256 "386b329424787ade965138a615e12617858ed378d0e69b089790ca541fd77b60"
+  version "2.1.0,16"
+  sha256 "dbfc671684f8df250342e413353f4f83367e9796b81c5c621164dbcd5b0045b4"
 
   url "https://github.com/benmkramer/ScreenshotMaxxing/releases/download/v#{version.csv.first}/ScreenshotMaxxing-#{version.csv.first}.dmg"
   name "ScreenshotMaxxing"
